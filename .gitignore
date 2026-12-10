@@ -1,0 +1,25 @@
+# Maven build output
+target/
+dependency-reduced-pom.xml
+
+# Packaged apps, installers and submission bundles (large binaries)
+dist/
+CD_PACKAGE/
+*.dmg
+*.zip
+*.app/
+
+# Runtime data (created automatically on first launch)
+database/*.db
+reports/*.csv
+
+# Local/private material
+cp.txt
+report/
+report-tools/
+
+# OS and editor files
+.DS_Store
+.idea/
+*.iml
+.vscode/
