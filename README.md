@@ -10,24 +10,24 @@
 A complete **offline desktop application for a small property office**, written
 from scratch in **Java Swing** with **JDBC**, **SQLite** and **Maven**. It keeps
 properties, owners, renters, rent agreements, sales, rent payments and repairs
-in one local database, and exports real CSV reports.
+in one local database, and exports CSV reports.
 
-Built as a **BCA final-semester project** — no server, no cloud, no Spring, no
-web framework. Just Java, Swing and SQLite, packaged as one runnable JAR.
+Built as a **BCA final-semester project**. It runs entirely on the local machine
+and builds to one runnable JAR.
 
 ### Highlights
 
-- **10 working pages** — dashboard, properties, owners, renters, rent, sales,
+- **10 working pages:** dashboard, properties, owners, renters, rent, sales,
   payments, repairs, reports and settings, plus a secure login.
-- **Real business rules, not just CRUD** — a sold property cannot be rented, a
-  property can have only one active rent, and selling a rented property ends the
-  rent and marks it sold in a single database transaction.
-- **Layered architecture** — Swing UI → services (validation and rules) → DAOs
+- **Business rules enforced:** a sold property cannot be rented, a property can
+  have only one active rent, and selling a rented property ends the rent and
+  marks it sold in a single database transaction.
+- **Layered architecture:** Swing UI → services (validation and rules) → DAOs
   (`PreparedStatement` only) → SQLite.
-- **Secure login** — SHA-256 password hashing with a per-user salt; no plain
-  text passwords anywhere.
-- **Live reports** — 23 summary figures computed from SQLite and 8 CSV exports.
-- **Tested** — 24 automated tests covering the schema, the business rules and
+- **Secure login:** SHA-256 password hashing with a per-user salt. Passwords
+  never appear in plain text.
+- **Live reports:** 23 summary figures computed from SQLite and 8 CSV exports.
+- **Tested:** 24 automated tests covering the schema, the business rules and
   the UI layout.
 
 ---
